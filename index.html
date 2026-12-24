@@ -43,7 +43,7 @@ button,.go{font:inherit;min-height:48px;cursor:pointer;border-radius:99px}
   </div>
 </section>
 <audio id="song" src="song.mp3" preload="auto" loop></audio>
-<button id="sound" type="button" hidden>Pause music</button>
+<button id="sound" type="button" hidden>for you</button>
 
 <style>
 #birthday{position:relative;min-height:100vh;min-height:100svh;background:var(--peri);overflow:hidden;display:grid;align-items:end;padding:clamp(300px,48vh,460px) max(5vw,18px) clamp(48px,8vh,96px)}
@@ -178,7 +178,7 @@ function fall(){
 function blow(){
   const out=$('wish').classList.toggle('out');
   $('blow').textContent=out?'Light them again':'Blow out the candles';
-  $('msg').textContent=out?'Wish made. Now go and talk about it for the next three hours.':'Close your eyes, think of something good, then blow.';
+  $('msg').textContent=out?'Wish made. Now enjoy your day and be happy.':'Close your eyes, think of something good, then blow.';
   if(out)burst();
 }
 $('blow').onclick=blow;$('cake').onclick=blow;
